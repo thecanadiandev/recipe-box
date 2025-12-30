@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { MOCK_RECIPES } from './mock-recipes';
 
 @Component({
   selector: 'app-root',
@@ -9,12 +10,13 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('My recipe box');
+  protected readonly recipe = signal(MOCK_RECIPES[0]);
 
   handleNext() {
-    console.log('Next recipe button clicked');
+    this.recipe.set(MOCK_RECIPES[1]);
   }
 
   handlePrevious() {
-    console.log('Previous recipe button clicked');
+    this.recipe.set(MOCK_RECIPES[0]);
   }
 }
