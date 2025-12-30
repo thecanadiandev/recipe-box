@@ -15,4 +15,18 @@ export class Recipe {
   getRecipeById(id: number): RecipeModel {
     return this.recipes().find((item) => item.id === id)!;
   }
+
+  addNewRecipe(recipe: Partial<RecipeModel>) {
+    this.recipes.update((items) => [
+      ...items,
+      {
+        id: +this.recipes().length + 1,
+        name: recipe.name || '',
+        description: recipe.description || '',
+        isFavorite: recipe.isFavorite || false,
+        ingredients: [],
+        imgUrl: recipe.imgUrl || '',
+      },
+    ]);
+  }
 }

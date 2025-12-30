@@ -1,0 +1,59 @@
+<div class="form-container">
+  <h2 class="form-title">Add New Recipe</h2>
+
+  <form [formGroup]="addRecipeForm" (ngSubmit)="onSubmit()">
+    <!-- Name Field -->
+    <div class="form-group">
+      <label for="name">Recipe Name *</label>
+      <input
+        type="text"
+        formControlName="name"
+        id="name"
+        autocomplete="off"
+        placeholder="Enter recipe name"
+      />
+      @if(isNameInvalid){
+      <span class="error-message"> Name is invalid</span>
+      }
+    </div>
+
+    <!-- Description Field -->
+    <div class="form-group">
+      <label for="description">Description</label>
+      <textarea
+        id="description"
+        placeholder="Enter recipe description"
+        autocomplete="off"
+        formControlName="description"
+        rows="4"
+      ></textarea>
+      @if(isDescriptionInvalid){
+      <span class="error-message"> Description is invalid</span>
+      }
+    </div>
+
+    <!-- Image URL Field -->
+    <div class="form-group">
+      <label for="imgUrl">Image URL</label>
+      <input
+        type="url"
+        formControlName="imgUrl"
+        id="imgUrl"
+        placeholder="https://example.com/image.jpg"
+      />
+    </div>
+
+    <!-- Favorite Checkbox -->
+    <div class="form-group checkbox-group">
+      <label class="checkbox-label">
+        <input type="checkbox" formControlName="isFavorite" />
+        <span>Mark as favorite</span>
+      </label>
+    </div>
+
+    <!-- Submit Button -->
+    <div class="form-actions">
+      <button [disabled]="!addRecipeForm.valid" type="submit" class="submit-btn">Add Recipe</button>
+    </div>
+  </form>
+</div>
