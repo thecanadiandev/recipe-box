@@ -20,10 +20,6 @@ export class RecipeList {
     return MOCK_RECIPES.filter((item) => item.name.toLowerCase().startsWith(term));
   });
 
-  protected handleFormsChange(value: string) {
-    this.searchTerm.set(value);
-  }
-
   protected handleSelectionChange(recipe: RecipeModel) {
     this.recipe.set(recipe);
     this.searchTerm.set('');

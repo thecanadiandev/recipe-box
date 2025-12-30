@@ -5,8 +5,7 @@
       type="text"
       class="search-input"
       placeholder="Type to search..."
-      [ngModel]="searchTerm()"
-      (ngModelChange)="handleFormsChange($event)"
+      [(ngModel)]="searchTerm"
     />
 
     @if(filteredRecipes().length > 0) {
