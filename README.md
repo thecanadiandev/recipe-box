@@ -1,59 +1,24 @@
 # RecipeBox
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
+We use Gemini cli and Angular Ai tutor to guide us through the modules.
 
-## Development server
+## What we build 
 
-To start a local development server, run:
+A home page 
 
-```bash
-ng serve
-```
+<img width="878" height="350" alt="image" src="https://github.com/user-attachments/assets/9152b5dd-ec3e-4790-a291-3587629116cd" />
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+A recipes page with search filter 
 
-## Code scaffolding
+<img width="877" height="442" alt="image" src="https://github.com/user-attachments/assets/b2f4ff0f-bb55-4472-8e8b-572470752ee7" />
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+A recipe detals page 
 
-```bash
-ng generate component component-name
-```
+<img width="878" height="842" alt="image" src="https://github.com/user-attachments/assets/65d2b278-21d3-4bc5-8a55-d270adc149dc" />
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Add new recipe page with validations
 
-```bash
-ng generate --help
-```
+<img width="879" height="871" alt="image" src="https://github.com/user-attachments/assets/458785d1-42e6-4ca4-a585-6217e2513b6d" />
 
-## Building
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
