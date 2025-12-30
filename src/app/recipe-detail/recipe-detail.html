@@ -1,14 +1,14 @@
 <div class="recipe-detail">
   <div class="recipe-header">
-    <img [src]="recipe().imgUrl" [alt]="recipe().name" class="recipe-image" />
+    <img [src]="recipe.imgUrl" [alt]="recipe.name" class="recipe-image" />
     <div class="recipe-info">
       <h2>
-        {{ recipe().name }}
-        @if(recipe().isFavorite) {
+        {{ recipe.name }}
+        @if(recipe.isFavorite) {
         <span>⭐</span>
         }
       </h2>
-      <p>{{ recipe().description }}</p>
+      <p>{{ recipe.description }}</p>
     </div>
   </div>
 

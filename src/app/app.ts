@@ -1,12 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RecipeList } from './recipe-list/recipe-list';
+import { RouterOutlet } from '@angular/router';
+import { Navbar } from './navbar/navbar';
 
 @Component({
   selector: 'app-root',
-  imports: [RecipeList],
+  imports: [RouterOutlet, Navbar],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
-export class App {
-  protected readonly title = signal('My recipe box');
-}
+export class App {}

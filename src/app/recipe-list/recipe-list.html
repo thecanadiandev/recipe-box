@@ -12,18 +12,16 @@
     <div class="filtered-recipes">
       <ul>
         @for(recipe of filteredRecipes(); track recipe.id) {
-        <li (click)="handleSelectionChange(recipe)" class="recipe-item">
-          <div class="recipe-item-info">
-            <span class="recipe-item-name">{{ recipe.name }}</span>
-          </div>
+        <li class="recipe-item">
+          <a [routerLink]="['/recipes', recipe.id]">
+            <div class="recipe-item-info">
+              <span class="recipe-item-name">{{ recipe.name }}</span>
+            </div>
+          </a>
         </li>
         }
       </ul>
     </div>
     }
   </div>
-
-  @if(recipe()) {
-  <app-recipe-detail [recipe]="recipe()!" />
-  }
 </div>

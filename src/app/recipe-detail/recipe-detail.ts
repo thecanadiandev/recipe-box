@@ -1,5 +1,7 @@
-import { Component, computed, input, signal } from '@angular/core';
+import { Component, computed, inject, input, signal } from '@angular/core';
 import { RecipeModel } from '../models';
+import { Recipe } from '../recipe';
+import { ActivatedRoute } from '@angular/router';
 
 @Component({
   selector: 'app-recipe-detail',
@@ -8,10 +10,14 @@ import { RecipeModel } from '../models';
   styleUrl: './recipe-detail.css',
 })
 export class RecipeDetail {
-  recipe = input.required<RecipeModel>();
-  protected servings = signal<number>(1);
+  protected activatedRoute = inject(ActivatedRoute);
+  private readonly recipeId = this.activatedRoute.snapshot.params['id'];
+  private recipeService = inject(Recipe);
+  protected readonly recipe = this.recipeService.getRecipeById(+this.recipeId);
+
+  protected readonly servings = signal<number>(1);
   protected readonly adjustedIngredients = computed(() => {
-    return this.recipe().ingredients.map((ing) => {
+    return this.recipe.ingredients.map((ing) => {
       return {
         ...ing,
         quantity: ing.quantity * this.servings(),
