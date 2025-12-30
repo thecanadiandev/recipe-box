@@ -1,0 +1,19 @@
+<button (click)="handleNext()">Next recipe</button>
+<button (click)="handlePrevious()">Previous recipe</button>
+
+<h2>Recipes</h2>
+<p>{{ recipe().name }}</p>
+<p>{{ recipe().description }}</p>
+<img [src]="recipe().imgUrl" [alt]="recipe().name" />
+
+<hr />
+<p>{{ servings() }}</p>
+<button (click)="addServings()">+</button>
+<button (click)="removeServings()">-</button>
+
+<h2>Ingredients</h2>
+<ul>
+  @for(ing of adjustedIngredients(); track ing.name) {
+  <li>{{ ing.name }} - {{ ing.quantity }}</li>
+  }
+</ul>
