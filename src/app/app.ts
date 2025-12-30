@@ -9,4 +9,12 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('My recipe box');
+
+  handleNext() {
+    console.log('Next recipe button clicked');
+  }
+
+  handlePrevious() {
+    console.log('Previous recipe button clicked');
+  }
 }
