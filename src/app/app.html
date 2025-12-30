@@ -5,3 +5,8 @@
 <h2>Recipes</h2>
 <p>{{ recipe().name }}</p>
 <p>{{ recipe().description }}</p>
+
+<hr />
+<p>{{ servings() }}</p>
+<button (click)="addServings()">+</button>
+<button (click)="removeServings()">-</button>
