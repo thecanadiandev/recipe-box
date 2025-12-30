@@ -1,10 +1,30 @@
 <div class="recipe-list">
-  <div class="recipe-header">
-    <div class="navigation-buttons">
-      <button class="nav-button previous" (click)="handlePrevious()">Previous recipe</button>
-      <button class="nav-button next" (click)="handleNext()">Next recipe</button>
+  <div class="search-section">
+    <h3 class="search-header">Search Recipes</h3>
+    <input
+      type="text"
+      class="search-input"
+      placeholder="Type to search..."
+      [ngModel]="searchTerm()"
+      (ngModelChange)="handleFormsChange($event)"
+    />
+
+    @if(filteredRecipes().length > 0) {
+    <div class="filtered-recipes">
+      <ul>
+        @for(recipe of filteredRecipes(); track recipe.id) {
+        <li (click)="handleSelectionChange(recipe)" class="recipe-item">
+          <div class="recipe-item-info">
+            <span class="recipe-item-name">{{ recipe.name }}</span>
+          </div>
+        </li>
+        }
+      </ul>
     </div>
+    }
   </div>
 
-  <app-recipe-detail [recipe]="recipe()" />
+  @if(recipe()) {
+  <app-recipe-detail [recipe]="recipe()!" />
+  }
 </div>
