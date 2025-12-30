@@ -5,6 +5,7 @@
 <h2>Recipes</h2>
 <p>{{ recipe().name }}</p>
 <p>{{ recipe().description }}</p>
+<img [src]="recipe().imgUrl" [alt]="recipe().name" />
 
 <hr />
 <p>{{ servings() }}</p>

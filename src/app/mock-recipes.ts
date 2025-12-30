@@ -12,6 +12,7 @@ export const MOCK_RECIPES: RecipeModel[] = [
       { name: 'Pecorino Romano Cheese', quantity: 50, unit: 'g' },
       { name: 'Black Pepper', quantity: 1, unit: 'tsp' },
     ],
+    imgUrl: 'https://placehold.co/600x400?text=Spaghetti+Carbonara',
   },
   {
     id: 2,
@@ -23,5 +24,6 @@ export const MOCK_RECIPES: RecipeModel[] = [
       { name: 'Fresh Basil', quantity: 1, unit: 'bunch' },
       { name: 'Extra Virgin Olive Oil', quantity: 2, unit: 'tbsp' },
     ],
+    imgUrl: 'https://placehold.co/600x400?text=Caprese+Salad',
   },
 ];

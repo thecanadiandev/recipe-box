@@ -1,11 +1,9 @@
 import { Component, computed, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { MOCK_RECIPES } from './mock-recipes';
-import { NgClass } from '../../node_modules/@angular/common/types/_common_module-chunk';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, NgClass],
+  imports: [],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
