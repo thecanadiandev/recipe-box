@@ -10,3 +10,10 @@
 <p>{{ servings() }}</p>
 <button (click)="addServings()">+</button>
 <button (click)="removeServings()">-</button>
+
+<h2>Ingredients</h2>
+<ul>
+  @for(ing of adjustedIngredients(); track ing.name) {
+  <li>{{ ing.name }} - {{ ing.quantity }}</li>
+  }
+</ul>
